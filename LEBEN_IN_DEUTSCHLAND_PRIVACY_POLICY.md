@@ -161,4 +161,14 @@ Wenn Sie Fragen zu dieser Datenschutzerklärung haben, können Sie uns kontaktie
 
 - Per E-Mail: softavanco@gmail.com
 
+## Haftungsausschluss
+
+Diese Anwendung ist ein unabhängiges Bildungswerkzeug und repräsentiert keine deutsche Regierungsstelle oder das Bundesamt für Migration und Flüchtlinge (BAMF).
+
+- Wir sind nicht mit dem BAMF oder einer deutschen Regierungsinstitution verbunden
+- Für offizielle Informationen zum Einbürgerungstest besuchen Sie bitte: http://www.bamf.de
+- Diese App dient ausschließlich Bildungs- und Vorbereitungszwecken
+- Alle Inhalte basieren auf öffentlich verfügbaren Materialien
+- Bitte überprüfen Sie alle Informationen mit offiziellen Quellen vor Ihrem eigentlichen Test
+
 Erstellt mit dem kostenlosen Datenschutzerklärung-Generator
